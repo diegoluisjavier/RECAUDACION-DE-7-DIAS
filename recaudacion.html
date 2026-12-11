@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recaudacion Pago Facil</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <h1>Pago Facil</h1>
+    <h2>Recaudacion semanal</h2>
+
+    <div class="contenedor">
+
+        <h3>Ingresar recaudacion por dia</h3>
+
+        <label>Lunes:</label>
+        <input type="number" id="lunes" min="0">
+
+        <label>Martes:</label>
+        <input type="number" id="martes" min="0">
+
+        <label>Miercoles:</label>
+        <input type="number" id="miercoles" min="0">
+
+        <label>Jueves:</label>
+        <input type="number" id="jueves" min="0">
+
+        <label>Viernes:</label>
+        <input type="number" id="viernes" min="0">
+
+        <label>Sabado:</label>
+        <input type="number" id="sabado" min="0">
+
+        <label>Domingo:</label>
+        <input type="number" id="domingo" min="0">
+
+        <button onclick="calcular()">Calcular</button>
+
+        <div id="resultado"></div>
+
+    </div>
+
+    <script src="scriptss.js"></script>
+
+</body>
+</html>
